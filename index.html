@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta name="google-site-verification" content="spVfRYxtlal2emFItfpvQGapo8YARgAkLoptzy5HoOk">
+  <meta name="google-site-verification" content="spVfRYxtlal2emFItfpvQGapo8YARgAkLoptzy5HoOk">
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,9 +10,7 @@
   <title>My IDM for Windows | Smart Download Manager</title>
 
   <meta name="description" content="Download My IDM for Windows. Manage, pause and resume supported downloads, organize files and control download speeds with My IDM Download Manager.">
-
   <meta name="robots" content="index, follow">
-
   <meta name="theme-color" content="#080f1e">
 
   <link rel="canonical" href="https://shenuinfo7.github.io/My-IDM-Website/">
@@ -38,10 +36,10 @@
     "name": "My IDM",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Windows",
-    "softwareVersion": "1.0.0",
+    "softwareVersion": "1.0.1",
     "description": "My IDM is a Windows download manager designed to help users organize and manage downloads.",
     "url": "https://shenuinfo7.github.io/My-IDM-Website/",
-    "downloadUrl": "https://github.com/shenuinfo7/My-IDM/releases/latest/download/My.Internet.Download.Manager.Setup.1.0.0.exe",
+    "downloadUrl": "https://github.com/shenuinfo7/My-IDM/releases/latest/download/My.Internet.Download.Manager.Setup.1.0.1.exe",
     "image": "https://shenuinfo7.github.io/My-IDM-Website/assets/app-icon.png"
   }
   </script>
@@ -283,60 +281,53 @@
       margin: 0;
     }
 
-    /* Screenshot area */
-   /* Screenshot Gallery */
-.showcase {
-  background: #0d182a;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-}
+    /* Screenshot Gallery */
+    .showcase {
+      background: #0d182a;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
 
-.screenshot-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
-}
+    .screenshot-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
 
-.screenshot-card {
-  overflow: hidden;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 15px;
-  transition: .25s;
-}
+    .screenshot-card {
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      transition: .25s;
+    }
 
-.screenshot-card:hover {
-  transform: translateY(-5px);
-  border-color: rgba(57,197,245,.5);
-  box-shadow: 0 12px 30px rgba(0,0,0,.2);
-}
+    .screenshot-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(57,197,245,.5);
+      box-shadow: 0 12px 30px rgba(0,0,0,.2);
+    }
 
-.screenshot-card a {
-  display: block;
-  cursor: zoom-in;
-}
+    .screenshot-card a {
+      display: block;
+      cursor: zoom-in;
+    }
 
-.screenshot-card img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: contain;
-  background: #080f1e;
-  padding: 10px;
-}
+    .screenshot-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: contain;
+      background: #080f1e;
+      padding: 10px;
+    }
 
-.screenshot-caption {
-  padding: 15px 18px;
-  color: white;
-  font-size: 15px;
-  font-weight: bold;
-}
-
-@media(max-width: 750px) {
-  .screenshot-grid {
-    grid-template-columns: 1fr;
-  }
-}
+    .screenshot-caption {
+      padding: 15px 18px;
+      color: white;
+      font-size: 15px;
+      font-weight: bold;
+    }
 
     /* Download */
     .download-card {
@@ -433,11 +424,9 @@
       }
 
       .features-grid { grid-template-columns: 1fr; }
-
+      .screenshot-grid { grid-template-columns: 1fr; }
       .hero { padding: 75px 0; }
-
       section { padding: 65px 0; }
-
       .download-card { padding: 27px 18px; }
     }
   </style>
@@ -452,13 +441,13 @@
       <span>My IDM</span>
     </a>
 
-   <nav>
-  <a href="#features">Features</a>
-  <a href="#screenshots">Screenshots</a>
-  <a href="./pricing.html">Pricing</a>
-  <a href="#download">Download</a>
-  <a href="#faq">FAQ</a>
-</nav>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="./pricing.html">Pricing</a>
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+    </nav>
   </div>
 </header>
 
@@ -486,7 +475,7 @@
 
       <div class="hero-actions">
         <a class="btn btn-primary"
-           href="https://github.com/shenuinfo7/My-IDM/releases/latest/download/My.Internet.Download.Manager.Setup.1.0.0.exe">
+           href="https://github.com/shenuinfo7/My-IDM/releases/latest/download/My.Internet.Download.Manager.Setup.1.0.1.exe">
           ↓ Download for Windows
         </a>
 
@@ -496,126 +485,125 @@
       </div>
 
       <div class="hero-note">
-        Version 1.0.0 · Windows · Official Release
+        Version 1.0.1 · Windows · Official Release
       </div>
 
     </div>
   </section>
-  
-    
-<section class="extension-section" id="chrome-extension">
-  <div class="extension-card">
-    <div class="extension-icon">🧩</div>
 
-    <h2>My IDM Chrome Extension</h2>
+  <!-- CHROME EXTENSION -->
+  <section class="extension-section" id="chrome-extension">
+    <div class="extension-card">
+      <div class="extension-icon">🧩</div>
 
-    <p>
-      Connect your Chrome browser with My IDM Download Manager.
-      Download the extension and install it manually using Chrome Developer Mode.
-    </p>
+      <h2>My IDM Chrome Extension</h2>
 
-    <div class="extension-version">
-      Version 1.0.5 · For My IDM v11
+      <p>
+        Connect your Chrome browser with My IDM Download Manager.
+        Download the extension and install it manually using Chrome Developer Mode.
+      </p>
+
+      <div class="extension-version">
+        Version 1.0.5 · For My IDM v11
+      </div>
+
+      <a
+        class="extension-download-btn"
+        href="https://github.com/shenuinfo7/My-IDM-Website/raw/refs/heads/gh-pages/My-IDM-Extension-v1.0.5-for-MyIDM-v11.zip"
+        download>
+        ⬇ Download Chrome Extension
+      </a>
+
+      <div class="extension-instructions">
+        <h3>How to Install</h3>
+        <ol>
+          <li>Download the ZIP file.</li>
+          <li>Extract the ZIP file on your computer.</li>
+          <li>Open Chrome and visit <b>chrome://extensions</b>.</li>
+          <li>Enable <b>Developer mode</b>.</li>
+          <li>Click <b>Load unpacked</b>.</li>
+          <li>Select the extracted extension folder containing manifest.json.</li>
+        </ol>
+      </div>
     </div>
+  </section>
 
-    <a
-      class="extension-download-btn"
-      href="https://github.com/shenuinfo7/My-IDM-Website/raw/refs/heads/gh-pages/My-IDM-Extension-v1.0.5-for-MyIDM-v11.zip"
-      download>
-      ⬇ Download Chrome Extension
-    </a>
+  <style>
+    .extension-section {
+      padding: 65px 20px;
+      background: #080f1e;
+      color: #eaf3ff;
+    }
 
-    <div class="extension-instructions">
-      <h3>How to Install</h3>
-      <ol>
-        <li>Download the ZIP file.</li>
-        <li>Extract the ZIP file on your computer.</li>
-        <li>Open Chrome and visit <b>chrome://extensions</b>.</li>
-        <li>Enable <b>Developer mode</b>.</li>
-        <li>Click <b>Load unpacked</b>.</li>
-        <li>Select the extracted extension folder containing manifest.json.</li>
-      </ol>
-    </div>
-  </div>
-</section>
+    .extension-card {
+      max-width: 650px;
+      margin: auto;
+      padding: 35px 25px;
+      text-align: center;
+      background: #111d32;
+      border: 1px solid #263a58;
+      border-radius: 18px;
+    }
 
-<style>
-.extension-section {
-  padding: 65px 20px;
-  background: #080f1e;
-  color: #eaf3ff;
-}
+    .extension-icon {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
 
-.extension-card {
-  max-width: 650px;
-  margin: auto;
-  padding: 35px 25px;
-  text-align: center;
-  background: #111d32;
-  border: 1px solid #263a58;
-  border-radius: 18px;
-}
+    .extension-card h2 {
+      font-size: 27px;
+      margin-bottom: 14px;
+    }
 
-.extension-icon {
-  font-size: 48px;
-  margin-bottom: 15px;
-}
+    .extension-card p {
+      color: #a9bdd5;
+      line-height: 1.7;
+    }
 
-.extension-card h2 {
-  font-size: 27px;
-  margin-bottom: 14px;
-}
+    .extension-version {
+      display: inline-block;
+      margin: 20px 0;
+      padding: 8px 14px;
+      border-radius: 20px;
+      background: #172640;
+      color: #39c5f5;
+      font-size: 13px;
+    }
 
-.extension-card p {
-  color: #a9bdd5;
-  line-height: 1.7;
-}
+    .extension-download-btn {
+      display: block;
+      max-width: 330px;
+      margin: 0 auto 30px;
+      padding: 15px;
+      background: linear-gradient(90deg, #168cf0, #39c5f5);
+      border-radius: 9px;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+    }
 
-.extension-version {
-  display: inline-block;
-  margin: 20px 0;
-  padding: 8px 14px;
-  border-radius: 20px;
-  background: #172640;
-  color: #39c5f5;
-  font-size: 13px;
-}
+    .extension-download-btn:hover {
+      opacity: .88;
+    }
 
-.extension-download-btn {
-  display: block;
-  max-width: 330px;
-  margin: 0 auto 30px;
-  padding: 15px;
-  background: linear-gradient(90deg, #168cf0, #39c5f5);
-  border-radius: 9px;
-  color: white;
-  font-weight: bold;
-  text-decoration: none;
-}
+    .extension-instructions {
+      text-align: left;
+      padding: 20px;
+      background: #080f1e;
+      border-radius: 12px;
+    }
 
-.extension-download-btn:hover {
-  opacity: .88;
-}
+    .extension-instructions h3 {
+      color: #39c5f5;
+      margin-bottom: 15px;
+    }
 
-.extension-instructions {
-  text-align: left;
-  padding: 20px;
-  background: #080f1e;
-  border-radius: 12px;
-}
-
-.extension-instructions h3 {
-  color: #39c5f5;
-  margin-bottom: 15px;
-}
-
-.extension-instructions ol {
-  padding-left: 22px;
-  line-height: 2;
-  color: #c6d6e9;
-}
-</style>
-
+    .extension-instructions ol {
+      padding-left: 22px;
+      line-height: 2;
+      color: #c6d6e9;
+    }
+  </style>
 
   <!-- FEATURES -->
   <section id="features">
@@ -672,8 +660,6 @@
   </section>
 
   <!-- SCREENSHOTS -->
- 
-  <!-- SCREENSHOTS -->
   <section class="showcase" id="screenshots">
     <div class="container">
 
@@ -688,46 +674,48 @@
 
         <div class="screenshot-card">
           <a href="./assets/my-idm%201.png" target="_blank">
-            <img
-  src="./assets/my-idm%201.png"
-  alt="My IDM Screenshot 1"
-  style="width:100%; display:block;"
->
+            <img src="./assets/my-idm%201.png"
+                 alt="My IDM Screenshot 1">
           </a>
           <div class="screenshot-caption">My IDM – Main Interface</div>
         </div>
 
         <div class="screenshot-card">
           <a href="./assets/my-idm%202.png" target="_blank">
-            <img src="./assets/my-idm%202.png" alt="My IDM Screenshot 2" loading="lazy">
+            <img src="./assets/my-idm%202.png"
+                 alt="My IDM Screenshot 2" loading="lazy">
           </a>
           <div class="screenshot-caption">My IDM – Screenshot 2</div>
         </div>
 
         <div class="screenshot-card">
           <a href="./assets/my-idm%203.png" target="_blank">
-            <img src="./assets/my-idm%203.png" alt="My IDM Screenshot 3" loading="lazy">
+            <img src="./assets/my-idm%203.png"
+                 alt="My IDM Screenshot 3" loading="lazy">
           </a>
           <div class="screenshot-caption">My IDM – Screenshot 3</div>
         </div>
 
         <div class="screenshot-card">
           <a href="./assets/my-idm%204.png" target="_blank">
-            <img src="./assets/my-idm%204.png" alt="My IDM Screenshot 4" loading="lazy">
+            <img src="./assets/my-idm%204.png"
+                 alt="My IDM Screenshot 4" loading="lazy">
           </a>
           <div class="screenshot-caption">My IDM – Screenshot 4</div>
         </div>
 
         <div class="screenshot-card">
           <a href="./assets/my-idm%205.png" target="_blank">
-            <img src="./assets/my-idm%205.png" alt="My IDM Screenshot 5" loading="lazy">
+            <img src="./assets/my-idm%205.png"
+                 alt="My IDM Screenshot 5" loading="lazy">
           </a>
           <div class="screenshot-caption">My IDM – Screenshot 5</div>
         </div>
 
         <div class="screenshot-card">
           <a href="./assets/my-idm%206.png" target="_blank">
-            <img src="./assets/my-idm%206.png" alt="My IDM Screenshot 6" loading="lazy">
+            <img src="./assets/my-idm%206.png"
+                 alt="My IDM Screenshot 6" loading="lazy">
           </a>
           <div class="screenshot-caption">My IDM – Screenshot 6</div>
         </div>
@@ -735,7 +723,6 @@
       </div>
     </div>
   </section>
-
 
   <!-- DOWNLOAD -->
   <section id="download">
@@ -752,13 +739,13 @@
         </p>
 
         <div class="version-info">
-          <span>Version: 1.0.0</span>
+          <span>Version: 1.0.1</span>
           <span>Platform: Windows</span>
           <span>Release: Official</span>
         </div>
 
         <a class="btn btn-primary"
-           href="https://github.com/shenuinfo7/My-IDM/releases/latest/download/My.Internet.Download.Manager.Setup.1.0.0.exe">
+           href="https://github.com/shenuinfo7/My-IDM/releases/latest/download/My.Internet.Download.Manager.Setup.1.0.1.exe">
           ↓ Download My IDM
         </a>
 
